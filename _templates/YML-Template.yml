@@ -1,0 +1,22 @@
+---
+Name: ''                          # Filename or path pattern (e.g., "id_rsa", ".bash_history")
+Description: ''                   # Brief description of what this file is
+Author: ''                        # Your name / handle
+Created: YYYY-MM-DD
+
+# Where the file is typically found
+Paths:
+  Linux:                          # List of paths for each platform (Windows, Linux, or macOS)
+    - ''
+  macOS:
+    - ''
+  Windows:
+    - ''
+
+# Known threats targeting this file
+Threats:
+  - ''                            # Links to threat reports or analyses
+
+# References and further reading
+Resources:
+  - ''
